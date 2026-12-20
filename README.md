@@ -1,26 +1,35 @@
-# 4SF25CI178_VAISHNAVI_ASSIGNMENT
-# Credit Card Fraud Detection – Exploratory Data Analysis
+#4SF25CI178_3B_VAISHNAVI
+# Credit Card Fraud Detection – Exploratory Data Analysis and Feature Engineering
+
+
 
 ## Project Overview
 
-This project focuses on Exploratory Data Analysis (EDA) and Feature Engineering using a credit card fraud detection dataset.
+This project focuses on Exploratory Data Analysis (EDA) and Feature Engineering using a Credit Card Fraud Detection dataset.
 
-The objective is to understand transaction patterns, identify factors associated with fraudulent transactions, clean the dataset, and create meaningful features for further analysis and predictive modelling.
+The main objective is to explore transaction patterns, identify factors associated with fraudulent transactions, clean the dataset, and create meaningful features for further analysis and predictive modelling.
 
-## Dataset
+## Dataset Source
 
-**Dataset:** Credit Card Fraud Detection  
-**Source:** Kaggle – kartik2112/fraud-detection
+The original dataset is obtained from Kaggle:
+
+**Credit Card Fraud Detection Dataset**
+
+https://www.kaggle.com/datasets/kartik2112/fraud-detection
 
 The dataset contains transaction details such as:
 - Transaction date and time
 - Transaction amount
 - Merchant and transaction category
 - Customer information
-- Customer and merchant geographical coordinates
+- Geographical coordinates
 - Fraud classification
 
-The dataset is divided into training and testing files.
+The dataset is divided into training and testing files:
+- `fraudTrain.csv`
+- `fraudTest.csv`
+
+The original CSV files are available through the Kaggle link above and are not duplicated in this repository.
 
 ## Technologies Used
 
@@ -34,23 +43,23 @@ The dataset is divided into training and testing files.
 ## Project Workflow
 
 ### 1. Data Loading and Inspection
-- Loaded training and testing datasets.
+- Loaded the training and testing datasets.
 - Examined dataset dimensions, columns and data types.
 - Inspected sample records and statistical summaries.
 
 ### 2. Data Cleaning
 - Checked missing values and duplicate records.
 - Handled missing numerical and categorical values.
-- Converted date columns into datetime format.
+- Converted date columns into appropriate datetime formats.
 - Removed unnecessary columns.
 - Checked invalid transaction amounts.
 
 ### 3. Exploratory Data Analysis
 Performed:
-- Univariate analysis
-- Bivariate analysis
-- Multivariate analysis
-- Correlation analysis
+- Univariate Analysis
+- Bivariate Analysis
+- Multivariate Analysis
+- Correlation Analysis
 
 Visualisations were used to understand transaction amounts, fraud distribution, transaction categories, customer demographics and transaction timing.
 
@@ -71,11 +80,13 @@ Created 12 additional features:
 11. Customer-to-merchant distance
 12. Customer transaction count
 
-### 5. Final Data Validation
+These features provide additional information for understanding transaction behaviour.
+
+### 5. Data Validation and Export
 - Checked missing values.
 - Verified duplicate records.
 - Ensured consistent columns across training and testing datasets.
-- Exported the processed datasets as CSV files.
+- Exported the processed datasets into CSV files.
 
 ## Key Findings
 
@@ -99,19 +110,19 @@ Both processed datasets contain zero missing values and zero duplicate records.
 ```text
 USN_SECTION/
 │
-├── EDA_Fraud_Detection.ipynb
 ├── README.md
-├── processed_fraud_train.csv
-├── processed_fraud_test.csv
-└── dataset/
-    ├── fraudTrain.csv
-    └── fraudTest.csv
+├── EDA_Feature_Engineering.ipynb
+├── EDA_Feature_Engineering.py
+│
+└── processed_data/
+    ├── processed_fraud_train.csv
+    └── processed_fraud_test.csv
 ```
 
 ## Limitations
 
-- The dataset has a highly imbalanced fraud distribution.
-- Observed patterns represent associations and do not establish causation.
+- The dataset contains a highly imbalanced fraud distribution.
+- Observed relationships represent associations and do not establish causation.
 - Customer age is calculated approximately using transaction year and birth year.
 - Customer transaction count is calculated over the available dataset and is not a historical, point-in-time feature.
 
@@ -123,5 +134,6 @@ The analysis helped identify transaction patterns, understand data characteristi
 
 ## Author
 
-**Vaishnavi Poojary**  
+**Vaishnavi Poojary**
+
 AIML Engineering Student
